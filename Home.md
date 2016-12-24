@@ -3,7 +3,7 @@ Welcome to the TOYSGO wiki!
 # 一、需求
 
 ### 功能模块
-![](https://github.com/GuoJianXSJ/TOYSGO/blob/master/functions.png)
+![](https://github.com/GuoJianXSJ/TOYSGO/blob/master/functions.jpg)
 ### 流程
 ![](https://github.com/GuoJianXSJ/TOYSGO/blob/master/flow1.png)
 
