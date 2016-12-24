@@ -2,6 +2,11 @@ Welcome to the TOYSGO wiki!
 
 # 一、需求
 
+### 功能模块
+![](https://github.com/GuoJianXSJ/TOYSGO/blob/master/functions.png)
+### 流程
+![](https://github.com/GuoJianXSJ/TOYSGO/blob/master/flow1.png)
+
 # 二、领域模型
 
 ### 用户
