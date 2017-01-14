@@ -42,9 +42,20 @@ curl "120.76.204.162:6060/signup?phone=138123123&password=123456&name=kkwo"
 
 curl -v --user 138123123:123456 120.76.204.162:6060/login
 
+### 获取用户信息
+
+curl -v --user 138123123:123456 "120.76.204.162:6060/getuserbyphone?phone=138123123"
+
 ### 发布玩具
+
 ### 搜索玩具
+
+curl --header "Authorization: Basic MTM4MTIzMTIzOjEyMzQ1Ng==" http://120.76.204.162:6060/getalltoys
+
 ### 预约玩具
+
+curl --header "Authorization: Basic MTM4MTIzMTIzOjEyMzQ1Ng==" "120.76.204.162:6060/renttoy?phone=138123123&toyid=1"
+
 ### 发放玩具
 ### 归还玩具
 ### 下架玩具
