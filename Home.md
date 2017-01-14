@@ -32,8 +32,16 @@ Welcome to the TOYSGO wiki!
 
 # 三、前后端接口
 
+使用basic校验
+
 ### 创建用户
+
+curl "120.76.204.162:6060/signup?phone=138123123&password=123456&name=kkwo"
+
 ### 用户登录
+
+curl -v --user 138123123:123456 120.76.204.162:6060/login
+
 ### 发布玩具
 ### 搜索玩具
 ### 预约玩具
